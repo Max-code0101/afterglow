@@ -1,13 +1,83 @@
-# Afterglow · 逐夜湾
+# AFTERGLOW · 逐夜湾
 
-A standalone arcade driving game in a fictional coastal city. Explore on foot, swap parked cars, run checkpoint races, deliver parcels and evade patrols. Progress stays in the browser.
+[![Play Now](https://img.shields.io/badge/PLAY-NOW-ff795b?style=for-the-badge)](https://afterglow-green.vercel.app/)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-black?style=flat-square&logo=vercel)
 
-## Play
+**Explore the city. Chase the sunset. Own the streets.**
 
-Hold W to accelerate, S to brake or reverse, and A or D to steer. Use Space to drift, Shift to boost, F to enter or leave a vehicle, M for the map, and R to return to the road. Touch controls appear on phones.
+AFTERGLOW is a standalone open-city arcade driving game set in a fictional coastal city. Explore on foot, switch vehicles, complete missions and evade patrols in a stylized sunset atmosphere.
 
-## Run
+## Play Online
 
-Open index.html in a browser or run `python3 -m http.server 8000` in this directory. Import the repository root into Vercel as a static site. No build step, accounts, secrets or dependencies are needed to play.
+**[Launch AFTERGLOW](https://afterglow-green.vercel.app/)**
 
-Barlow Condensed is distributed under the SIL Open Font License. See OFL.txt.
+Play directly in your browser. No downloads, accounts or installation required.
+
+## Features
+
+- Open-city driving and on-foot exploration
+- Vehicle switching, drifting and boosting
+- Checkpoint races and parcel delivery missions
+- Police pursuit and escape mechanics
+- Desktop keyboard and mobile touch controls
+- Progress saved locally in the browser
+
+## Controls
+
+| Key | Action |
+| --- | --- |
+| W | Accelerate |
+| S | Brake / reverse |
+| A / D | Steer |
+| Space | Drift |
+| Shift | Boost |
+| F | Enter / exit vehicle |
+| M | Map |
+| R | Return to the road |
+
+Touch controls appear on mobile devices.
+
+## Tech Stack
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Canvas API
+- Vercel
+
+No external runtime dependencies or build step required.
+
+## Run Locally
+
+Clone the repository (GitHub access is required if it is private):
+
+```bash
+git clone https://github.com/Max-code0101/afterglow.git
+cd afterglow
+python3 -m http.server 8000
+```
+
+Open [http://localhost:8000](http://localhost:8000) in your browser.
+
+Press `Ctrl+C` to stop the local server.
+
+## Deployment
+
+AFTERGLOW is hosted on Vercel and connected to its GitHub repository. Updates pushed to the `main` branch trigger automatic deployments under the configured Git integration.
+
+- Application preset: Other
+- Root directory: `./`
+- Output directory: `.`
+- Build command: Not required
+- Environment variables: Not required
+
+**Production:** https://afterglow-green.vercel.app/
+
+## Credits
+
+Barlow Condensed is distributed under the SIL Open Font License. See [OFL.txt](OFL.txt) for font licensing details.
+
+---
+
+**AFTERGLOW — The city comes alive after sunset.**
